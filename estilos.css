@@ -1,0 +1,42 @@
+
+/* Estilo General del contenido */
+body {
+  font-family: Monaco;
+  margin: 0;
+  background-color: #dedeff;
+  color: #333;
+}
+
+/* Contenedor principal con margen */
+.contenedor {
+  width: 80%;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: rgb(255, 255, 255);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+/* Estilo específico para el párrafo */
+#parrafo-resaltado {
+  font-style: italic;
+  
+  color: #36385a; /* Color del */
+  border-left: 5px solid #0078d4;
+  padding-left: 10px;
+}
+
+/* Estilo del Botón */
+button {
+  padding: 10px 20px;
+  background-color: #0bba54;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+/* Estilo del Botón2 */
+button:hover {
+  background-color: #005bb5;
+}
